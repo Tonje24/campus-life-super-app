@@ -4,32 +4,38 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Campus Life Super App</title>
+  <!-- Bootstrap for responsive layout -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body>
 
+  <!-- Site header -->
   <header class="site-header">
     <h1>Campus Life Super App</h1>
   </header>
 
-  <nav class="site-nav">
+  <!-- Main navigation -->
+  <nav class="site-nav" aria-label="Main navigation">
     <a href="index.html" class="active">Home</a>
     <a href="events.html">Events</a>
     <a href="dining.html">Dining</a>
     <a href="map.html">Map</a>
   </nav>
 
+  <!-- Hero image section -->
   <div class="site-hero">
-    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&q=80" alt="Campus"/>
+    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&q=80" alt="Students on campus"/>
     <div class="site-hero-text">
       <h2>Welcome to Campus Life</h2>
     </div>
   </div>
 
+  <!-- Quick info cards -->
   <h2 class="section-title">Upcoming Events</h2>
-  <div class="content-area">
+  <main class="content-area">
     <div class="quick-grid">
 
       <div class="quick-card">
@@ -51,15 +57,14 @@
       </div>
 
     </div>
-  </div>
 
-  <h2 class="section-title" id="news">Campus News</h2>
-  <div class="content-area">
-    <div id="news-container" class="cards-grid">
-      <p style="color:#888;">Loading news...</p>
-    </div>
-  </div>
+    <!-- Campus news section -->
+    <h2 class="section-title" id="news" style="padding-left:0;">Campus News</h2>
+    <div id="news-container" class="cards-grid"></div>
 
+  </main>
+
+  <!-- Footer -->
   <footer>
     <div class="footer-inner">
       <div class="footer-col">
@@ -77,6 +82,6 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="script.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
   <title>Map – Campus Life Super App</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body>
 
@@ -14,31 +14,48 @@
     <h1>Campus Life Super App</h1>
   </header>
 
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="events.html">Events</a>
     <a href="dining.html">Dining</a>
     <a href="map.html" class="active">Map</a>
   </nav>
 
-  <h2 class="section-title">Find Your Way Around</h2>
-  <div class="content-area">
+  <main class="content-area">
+    <h2 class="section-title" style="padding-left:0;">Find Your Way Around</h2>
+
+    <!-- Quick location buttons — clicking moves the map to that location -->
+    <div class="map-location-btns">
+      <button class="map-loc-btn active" data-loc="all">All Campus</button>
+      <button class="map-loc-btn" data-loc="dining">Dining</button>
+      <button class="map-loc-btn" data-loc="library">Library</button>
+      <button class="map-loc-btn" data-loc="sports">Sports</button>
+      <button class="map-loc-btn" data-loc="parking">Parking</button>
+    </div>
+
     <div class="map-layout">
 
-      <!-- Sidebar -->
+      <!-- Sidebar with search and filter -->
       <div class="map-sidebar">
         <h4>Search</h4>
-        <input type="text" id="map-search" class="map-search" placeholder="Search for a building..."/>
+        <input
+          type="text"
+          id="map-search"
+          class="map-search"
+          placeholder="Search for a building..."
+          aria-label="Search for a building"
+        />
 
         <h5>Filter by</h5>
         <div class="map-filters">
-          <button class="filter-btn active" data-type="all">All</button>
-          <button class="filter-btn" data-type="dining">Dining</button>
-          <button class="filter-btn" data-type="library">Library</button>
-          <button class="filter-btn" data-type="sports">Sports</button>
-          <button class="filter-btn" data-type="parking">Parking</button>
+          <button class="filter-btn map-filter-btn active" data-type="all">All</button>
+          <button class="filter-btn map-filter-btn" data-type="dining">Dining</button>
+          <button class="filter-btn map-filter-btn" data-type="library">Library</button>
+          <button class="filter-btn map-filter-btn" data-type="sports">Sports</button>
+          <button class="filter-btn map-filter-btn" data-type="parking">Parking</button>
         </div>
 
+        <!-- Building info shown after search -->
         <div id="building-info">
           <p id="building-name"></p>
           <p id="building-desc"></p>
@@ -46,19 +63,20 @@
         </div>
       </div>
 
-      <!-- Map -->
+      <!-- Google Maps iframe — src changes when location buttons are clicked -->
       <div class="map-frame">
         <iframe
           id="campus-map"
           loading="lazy"
           allowfullscreen
           referrerpolicy="no-referrer-when-downgrade"
+          title="North Park University Campus Map"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.0!2d-87.6555!3d41.9742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd2e8e4f2e7a1%3A0x1!2sNorth%20Park%20University!5e0!3m2!1sen!2sus!4v1680000000000">
         </iframe>
       </div>
 
     </div>
-  </div>
+  </main>
 
   <footer>
     <div class="footer-inner">
@@ -73,10 +91,10 @@
         <a href="dining.html">Dining</a>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 Campus Life Super App — </div>
+    <div class="footer-bottom">© 2026 Campus Life Super App</div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="script.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
